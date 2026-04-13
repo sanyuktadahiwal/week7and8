@@ -1,4 +1,4 @@
-import Java.util.Scanner;
+import java.util.Scanner;
 public class UnitConvertor {
     public static double convertKmToMiles(double km) {
         double km2miles = 0.621371;
@@ -26,26 +26,25 @@ public class UnitConvertor {
         System.out.println("3. Meters to Feet");
         System.out.println("4. Feet to Meters");
         int choice = scanner.nextInt();
-        double result = 0;
+        double result;
         switch (choice) {
-            case 1:
+            case 1 -> {
                 result = convertKmToMiles(value);
                 System.out.println(value + " kilometers is equal to " + result + " miles.");
-                break;
-            case 2:
+            }
+            case 2 -> {
                 result = convertMilesToKm(value);
                 System.out.println(value + " miles is equal to " + result + " kilometers.");
-                break;
-            case 3:
+            }
+            case 3 -> {
                 result = convertMetrestoFeet(value);
                 System.out.println(value + " meters is equal to " + result + " feet.");
-                break;
-            case 4:
+            }
+            case 4 -> {
                 result = convertFeetToMeters(value);
                 System.out.println(value + " feet is equal to " + result + " meters.");
-                break;
-            default:
-                System.out.println("Invalid choice.");
+            }
+            default -> System.out.println("Invalid choice.");
         }
         scanner.close();
     }
